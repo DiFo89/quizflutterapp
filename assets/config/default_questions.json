@@ -1,0 +1,785 @@
+{
+    "questions": [
+        {
+            "id": 1,
+            "text": "Какая самая длинная река в мире?",
+            "categoryId": 1,
+            "difficultyId": 1
+        },
+        {
+            "id": 2,
+            "text": "Столица Франции?",
+            "categoryId": 1,
+            "difficultyId": 1
+        },
+        {
+            "id": 3,
+            "text": "В каком океане находятся Гавайские острова?",
+            "categoryId": 1,
+            "difficultyId": 1
+        },
+        {
+            "id": 4,
+            "text": "Какая пустыня является самой большой в мире?",
+            "categoryId": 1,
+            "difficultyId": 1
+        },
+        {
+            "id": 5,
+            "text": "Какой пролив разделяет Европу и Африку?",
+            "categoryId": 1,
+            "difficultyId": 1
+        },
+        {
+            "id": 6,
+            "text": "Какое государство имеет самую длинную береговую линию в мире?",
+            "categoryId": 1,
+            "difficultyId": 2
+        },
+        {
+            "id": 7,
+            "text": "В какой стране находится пустыня Атакама?",
+            "categoryId": 1,
+            "difficultyId": 2
+        },
+        {
+            "id": 8,
+            "text": "Какой водопад является самым высоким в мире?",
+            "categoryId": 1,
+            "difficultyId": 2
+        },
+        {
+            "id": 9,
+            "text": "Какое озеро является самым глубоким в мире?",
+            "categoryId": 1,
+            "difficultyId": 2
+        },
+        {
+            "id": 10,
+            "text": "Какой город является самой высокой столицей в мире?",
+            "categoryId": 1,
+            "difficultyId": 2
+        },
+        {
+            "id": 11,
+            "text": "Какой пролив является самым узким в мире из используемых для международного судоходства?",
+            "categoryId": 1,
+            "difficultyId": 3
+        },
+        {
+            "id": 12,
+            "text": "В каком году был открыт пролив Дрейка?",
+            "categoryId": 1,
+            "difficultyId": 3
+        },
+        {
+            "id": 13,
+            "text": "Какая гора является самой дальней от центра Земли?",
+            "categoryId": 1,
+            "difficultyId": 3
+        },
+        {
+            "id": 14,
+            "text": "Какой вулкан извергался непрерывно дольше всех в истории наблюдений?",
+            "categoryId": 1,
+            "difficultyId": 3
+        },
+        {
+            "id": 15,
+            "text": "Какая страна имеет наибольшее количество часовых поясов на своей территории?",
+            "categoryId": 1,
+            "difficultyId": 3
+        },
+        {
+            "id": 16,
+            "text": "Какой полуостров является самым большим в мире?",
+            "categoryId": 1,
+            "difficultyId": 2
+        },
+        {
+            "id": 17,
+            "text": "Какое море не имеет берегов?",
+            "categoryId": 1,
+            "difficultyId": 2
+        },
+        {
+            "id": 18,
+            "text": "В какой стране находится самый большой коралловый риф?",
+            "categoryId": 1,
+            "difficultyId": 2
+        },
+        {
+            "id": 19,
+            "text": "Какой город расположен на двух континентах?",
+            "categoryId": 1,
+            "difficultyId": 2
+        },
+        {
+            "id": 20,
+            "text": "Какая страна не имеет выхода к морю, но имеет военно-морской флаг?",
+            "categoryId": 1,
+            "difficultyId": 2
+        },
+        {
+            "id": 21,
+            "text": "Какой остров является самым большим в мире?",
+            "categoryId": 1,
+            "difficultyId": 2
+        },
+        {
+            "id": 22,
+            "text": "Какая река протекает через самое большое количество стран?",
+            "categoryId": 1,
+            "difficultyId": 2
+        },
+        {
+            "id": 23,
+            "text": "В каком озере содержится около 20% всей пресной воды мира?",
+            "categoryId": 1,
+            "difficultyId": 2
+        },
+        {
+            "id": 24,
+            "text": "Какой город является самым северным миллионником в мире?",
+            "categoryId": 1,
+            "difficultyId": 2
+        },
+        {
+            "id": 25,
+            "text": "Какая страна имеет наибольшее количество официальных языков?",
+            "categoryId": 1,
+            "difficultyId": 2
+        },
+        {
+            "id": 26,
+            "text": "Какой вулкан имеет самый большой кратер в мире?",
+            "categoryId": 1,
+            "difficultyId": 3
+        },
+        {
+            "id": 27,
+            "text": "Какая страна имеет наибольшее количество границ с другими государствами?",
+            "categoryId": 1,
+            "difficultyId": 3
+        },
+        {
+            "id": 28,
+            "text": "Какой водопад является самым мощным по объёму падающей воды?",
+            "categoryId": 1,
+            "difficultyId": 3
+        },
+        {
+            "id": 29,
+            "text": "В каком году Антарктида была официально открыта?",
+            "categoryId": 1,
+            "difficultyId": 3
+        },
+        {
+            "id": 30,
+            "text": "Какое озеро является самым высокогорным судоходным озером в мире?",
+            "categoryId": 1,
+            "difficultyId": 3
+        },
+        {
+            "id": 31,
+            "text": "Какой пролив соединяет Чёрное и Мраморное моря?",
+            "categoryId": 1,
+            "difficultyId": 1
+        },
+        {
+            "id": 32,
+            "text": "В каком городе находится географический центр Европы?",
+            "categoryId": 1,
+            "difficultyId": 2
+        },
+        {
+            "id": 33,
+            "text": "Какая страна является самой маленькой по площади в Южной Америке?",
+            "categoryId": 1,
+            "difficultyId": 2
+        },
+        {
+            "id": 34,
+            "text": "Какой архипелаг называют 'Огненной Землёй'?",
+            "categoryId": 1,
+            "difficultyId": 2
+        },
+        {
+            "id": 35,
+            "text": "Какое озеро известно как 'Мёртвое море' Африки?",
+            "categoryId": 1,
+            "difficultyId": 2
+        },
+        {
+            "id": 36,
+            "text": "Какой город является самой южной столицей мира?",
+            "categoryId": 1,
+            "difficultyId": 3
+        },
+        {
+            "id": 37,
+            "text": "Какая река дважды пересекает экватор?",
+            "categoryId": 1,
+            "difficultyId": 3
+        },
+        {
+            "id": 38,
+            "text": "В каком году был впервые точно измерен Эверест?",
+            "categoryId": 1,
+            "difficultyId": 3
+        },
+        {
+            "id": 39,
+            "text": "Какая пустыня является самой холодной в мире?",
+            "categoryId": 1,
+            "difficultyId": 3
+        },
+        {
+            "id": 40,
+            "text": "Какой остров называют 'Галапагосами Индийского океана'?",
+            "categoryId": 1,
+            "difficultyId": 3
+        },
+        {
+            "id": 41,
+            "text": "В каком году началась Вторая мировая война?",
+            "categoryId": 2,
+            "difficultyId": 1
+        },
+        {
+            "id": 42,
+            "text": "Кто был первым президентом США?",
+            "categoryId": 2,
+            "difficultyId": 1
+        },
+        {
+            "id": 43,
+            "text": "Как звали первого царя всея Руси?",
+            "categoryId": 2,
+            "difficultyId": 2
+        },
+        {
+            "id": 44,
+            "text": "В каком году крестили Русь?",
+            "categoryId": 2,
+            "difficultyId": 2
+        },
+        {
+            "id": 45,
+            "text": "Какая битва стала переломным моментом в Великой Отечественной войне?",
+            "categoryId": 2,
+            "difficultyId": 2
+        },
+        {
+            "id": 46,
+            "text": "Кто написал 'Декларацию независимости США'?",
+            "categoryId": 2,
+            "difficultyId": 2
+        },
+        {
+            "id": 47,
+            "text": "Какой древний город был уничтожен извержением Везувия в 79 году?",
+            "categoryId": 2,
+            "difficultyId": 3
+        },
+        {
+            "id": 48,
+            "text": "В каком году пала Западная Римская империя?",
+            "categoryId": 2,
+            "difficultyId": 3
+        },
+        {
+            "id": 49,
+            "text": "Кто был последним императором Российской империи?",
+            "categoryId": 2,
+            "difficultyId": 3
+        },
+        {
+            "id": 50,
+            "text": "Какая цивилизация построила Мачу-Пикчу?",
+            "categoryId": 2,
+            "difficultyId": 3
+        },
+        {
+            "id": 51,
+            "text": "Как назывался первый письменный свод законов Древней Руси?",
+            "categoryId": 2,
+            "difficultyId": 2
+        },
+        {
+            "id": 52,
+            "text": "Кто возглавил первое кругосветное путешествие?",
+            "categoryId": 2,
+            "difficultyId": 2
+        },
+        {
+            "id": 53,
+            "text": "В каком году была подписана Великая хартия вольностей?",
+            "categoryId": 2,
+            "difficultyId": 3
+        },
+        {
+            "id": 54,
+            "text": "Какой древний город считался центром науки в исламском мире в IX–XIII веках?",
+            "categoryId": 2,
+            "difficultyId": 3
+        },
+        {
+            "id": 55,
+            "text": "Кто изобрёл печатный станок в Европе?",
+            "categoryId": 2,
+            "difficultyId": 2
+        },
+        {
+            "id": 56,
+            "text": "Какое событие положило начало Французской революции?",
+            "categoryId": 2,
+            "difficultyId": 2
+        },
+        {
+            "id": 57,
+            "text": "Как называлась столица Византийской империи?",
+            "categoryId": 2,
+            "difficultyId": 1
+        },
+        {
+            "id": 58,
+            "text": "Кто был главным противником Александра Македонского?",
+            "categoryId": 2,
+            "difficultyId": 3
+        },
+        {
+            "id": 59,
+            "text": "В каком году Колумб открыл Америку?",
+            "categoryId": 2,
+            "difficultyId": 1
+        },
+        {
+            "id": 60,
+            "text": "Какой договор завершил Тридцатилетнюю войну?",
+            "categoryId": 2,
+            "difficultyId": 3
+        },
+        {
+            "id": 61,
+            "text": "Какой русский царь получил прозвище 'Освободитель'?",
+            "categoryId": 2,
+            "difficultyId": 2
+        },
+        {
+            "id": 62,
+            "text": "В каком году произошла Куликовская битва?",
+            "categoryId": 2,
+            "difficultyId": 2
+        },
+        {
+            "id": 63,
+            "text": "Какое государство было главным противником России в Крымской войне 1853-1856 гг.?",
+            "categoryId": 2,
+            "difficultyId": 3
+        },
+        {
+            "id": 64,
+            "text": "Кто был первым римским императором?",
+            "categoryId": 2,
+            "difficultyId": 2
+        },
+        {
+            "id": 65,
+            "text": "Как назывался период в истории Англии с 1649 по 1660 год?",
+            "categoryId": 2,
+            "difficultyId": 3
+        },
+        {
+            "id": 66,
+            "text": "Какое событие послужило формальным поводом к началу Первой мировой войны?",
+            "categoryId": 2,
+            "difficultyId": 3
+        },
+        {
+            "id": 67,
+            "text": "Кто возглавлял СССР во время Карибского кризиса?",
+            "categoryId": 2,
+            "difficultyId": 2
+        },
+        {
+            "id": 68,
+            "text": "Какой город был столицей Золотой Орды?",
+            "categoryId": 2,
+            "difficultyId": 3
+        },
+        {
+            "id": 69,
+            "text": "В каком году была отменена крепостное право в России?",
+            "categoryId": 2,
+            "difficultyId": 2
+        },
+        {
+            "id": 70,
+            "text": "Кто из русских правителей первым принял титул 'Царь всея Руси'?",
+            "categoryId": 2,
+            "difficultyId": 2
+        },
+        {
+            "id": 71,
+            "text": "Какое сражение стало решающим в Северной войне?",
+            "categoryId": 2,
+            "difficultyId": 2
+        },
+        {
+            "id": 72,
+            "text": "Кто из этих правителей НЕ принадлежал к династии Романовых?",
+            "categoryId": 2,
+            "difficultyId": 3
+        },
+        {
+            "id": 73,
+            "text": "Какой договор завершил русско-японскую войну 1904-1905 гг.?",
+            "categoryId": 2,
+            "difficultyId": 3
+        },
+        {
+            "id": 74,
+            "text": "В каком году произошло восстание декабристов?",
+            "categoryId": 2,
+            "difficultyId": 2
+        },
+        {
+            "id": 75,
+            "text": "Какой город был столицей Византии до Константинополя?",
+            "categoryId": 2,
+            "difficultyId": 3
+        },
+        {
+            "id": 76,
+            "text": "Кто автор 'Истории государства Российского'?",
+            "categoryId": 2,
+            "difficultyId": 1
+        },
+        {
+            "id": 77,
+            "text": "Какое событие произошло раньше всех?",
+            "categoryId": 2,
+            "difficultyId": 3
+        },
+        {
+            "id": 78,
+            "text": "Как назывался первый советский искусственный спутник Земли?",
+            "categoryId": 2,
+            "difficultyId": 2
+        },
+        {
+            "id": 79,
+            "text": "Кто возглавлял Красную Армию во время Гражданской войны?",
+            "categoryId": 2,
+            "difficultyId": 2
+        },
+        {
+            "id": 80,
+            "text": "В каком году был подписан пакт Молотова-Риббентропа?",
+            "categoryId": 2,
+            "difficultyId": 3
+        },
+        {
+            "id": 81,
+            "text": "Угадайте фильм по фразе: 'Я — король мира!'",
+            "categoryId": 3,
+            "difficultyId": 1
+        },
+        {
+            "id": 82,
+            "text": "Какой персонаж произносит: 'Беги, Форест, беги!'?",
+            "categoryId": 3,
+            "difficultyId": 1
+        },
+        {
+            "id": 83,
+            "text": "Назовите фильм, где действие происходит в Ширэ",
+            "categoryId": 3,
+            "difficultyId": 2
+        },
+        {
+            "id": 84,
+            "text": "Угадайте песню по строчке: 'This hit, that ice cold'",
+            "categoryId": 3,
+            "difficultyId": 2
+        },
+        {
+            "id": 85,
+            "text": "В каком фильме герой использует 'Силу', чтобы поднять X-wing из болота?",
+            "categoryId": 3,
+            "difficultyId": 2
+        },
+        {
+            "id": 86,
+            "text": "Какая группа спела: 'I'm just a poor boy, I need no sympathy'?",
+            "categoryId": 3,
+            "difficultyId": 3
+        },
+        {
+            "id": 87,
+            "text": "Назовите фильм, где герой путешествует с синим диско-шаром",
+            "categoryId": 3,
+            "difficultyId": 3
+        },
+        {
+            "id": 88,
+            "text": "Угадайте игру по описанию: 'Космический инженер сражается с демонами на Марсе'",
+            "categoryId": 3,
+            "difficultyId": 3
+        },
+        {
+            "id": 89,
+            "text": "Какой фильм начинается с падения статуи Ленина?",
+            "categoryId": 3,
+            "difficultyId": 3
+        },
+        {
+            "id": 90,
+            "text": "Угадайте песню по звукоподражанию: 'Dun-dun-dun-dun-derrr-derrr'",
+            "categoryId": 3,
+            "difficultyId": 1
+        },
+        {
+            "id": 91,
+            "text": "Угадайте фильм по эмодзи: 🚗💥🌴👨👦",
+            "categoryId": 3,
+            "difficultyId": 2
+        },
+        {
+            "id": 92,
+            "text": "Какой герой говорит: 'Я — inevitable'?",
+            "categoryId": 3,
+            "difficultyId": 1
+        },
+        {
+            "id": 93,
+            "text": "Назовите игру, где можно строить пиксельные дома из кубов",
+            "categoryId": 3,
+            "difficultyId": 1
+        },
+        {
+            "id": 94,
+            "text": "Угадайте песню по описанию: 'Танцевальный хит про луну и поцелуи'",
+            "categoryId": 3,
+            "difficultyId": 2
+        },
+        {
+            "id": 95,
+            "text": "В каком фильме герой получает письмо с советами от своего будущего 'я'?",
+            "categoryId": 3,
+            "difficultyId": 3
+        },
+        {
+            "id": 96,
+            "text": "Какая группа исполняет песню со словами: 'Is this the real life? Is this just fantasy?'",
+            "categoryId": 3,
+            "difficultyId": 2
+        },
+        {
+            "id": 97,
+            "text": "Угадайте фильм по костюмам: 👨🔧 + 👩🎤 + 👴🎸",
+            "categoryId": 3,
+            "difficultyId": 3
+        },
+        {
+            "id": 98,
+            "text": "Назовите сериал, где главный герой варят голубой мет",
+            "categoryId": 3,
+            "difficultyId": 2
+        },
+        {
+            "id": 99,
+            "text": "Угадайте игру по персонажам: 📦👦 + 🏹👧 + 🗡️👨",
+            "categoryId": 3,
+            "difficultyId": 3
+        },
+        {
+            "id": 100,
+            "text": "Какой фильм заканчивается сценой в кафе под песню 'Where Is My Mind?'",
+            "categoryId": 3,
+            "difficultyId": 3
+        },
+        {
+            "id": 101,
+            "text": "Какой символ постоянно повторяется в Silent Hill 2?",
+            "categoryId": 3,
+            "difficultyId": 2
+        },
+        {
+            "id": 102,
+            "text": "Как зовут главного антагониста Resident Evil 2 (оригинал 1998 года)?",
+            "categoryId": 3,
+            "difficultyId": 3
+        },
+        {
+            "id": 103,
+            "text": "В какой части GTA впервые появился режим 'Безумия' (Rampage)?",
+            "categoryId": 3,
+            "difficultyId": 2
+        },
+        {
+            "id": 104,
+            "text": "Какой персонаж Silent Hill 3 НЕ является реинкарнацией героя из первой части?",
+            "categoryId": 3,
+            "difficultyId": 3
+        },
+        {
+            "id": 105,
+            "text": "Какой вирус стал причиной зомби-апокалипсиса в Resident Evil?",
+            "categoryId": 3,
+            "difficultyId": 1
+        },
+        {
+            "id": 106,
+            "text": "Какое оружие можно получить в GTA: San Andreas за прохождение всех миссий с нулевым уровнем ханта?",
+            "categoryId": 3,
+            "difficultyId": 3
+        },
+        {
+            "id": 107,
+            "text": "Как называется город-прототип Silent Hill?",
+            "categoryId": 3,
+            "difficultyId": 2
+        },
+        {
+            "id": 108,
+            "text": "Какой персонаж Resident Evil 7 говорит фразу: 'Welcome to the family, son'?",
+            "categoryId": 3,
+            "difficultyId": 1
+        },
+        {
+            "id": 109,
+            "text": "В какой миссии GTA V герои впервые встречаются все вместе?",
+            "categoryId": 3,
+            "difficultyId": 2
+        },
+        {
+            "id": 110,
+            "text": "Какой монстр из Silent Hill 2 олицетворяет сексуальное насилие?",
+            "categoryId": 3,
+            "difficultyId": 3
+        },
+        {
+            "id": 111,
+            "text": "Какой босс в Dark Souls 3 кричит 'Gael, slave knight!' перед атакой?",
+            "categoryId": 3,
+            "difficultyId": 3
+        },
+        {
+            "id": 112,
+            "text": "Что активирует 'Режим Разделяемой Судьбы' в Death Stranding?",
+            "categoryId": 3,
+            "difficultyId": 2
+        },
+        {
+            "id": 113,
+            "text": "Как называется техника парринга в Sekiro?",
+            "categoryId": 3,
+            "difficultyId": 1
+        },
+        {
+            "id": 114,
+            "text": "Какой персонаж Metal Gear Solid V говорит: 'Why are we still here? Just to suffer?'",
+            "categoryId": 3,
+            "difficultyId": 2
+        },
+        {
+            "id": 115,
+            "text": "Какое оружие в Elden Ring наносит урон через блок?",
+            "categoryId": 3,
+            "difficultyId": 3
+        },
+        {
+            "id": 116,
+            "text": "Какой механик Death Stranding связан с 'БТ-зоной'?",
+            "categoryId": 3,
+            "difficultyId": 2
+        },
+        {
+            "id": 117,
+            "text": "Кто произносит фразу 'Hesitation is defeat' в Sekiro?",
+            "categoryId": 3,
+            "difficultyId": 1
+        },
+        {
+            "id": 118,
+            "text": "Какой босс Dark Souls 1 скрыт за иллюзорной стеной в Анор Лондо?",
+            "categoryId": 3,
+            "difficultyId": 3
+        },
+        {
+            "id": 119,
+            "text": "Что делает 'Chiral Printer' в Death Stranding?",
+            "categoryId": 3,
+            "difficultyId": 3
+        },
+        {
+            "id": 120,
+            "text": "Какой код нужно ввести в Metal Gear 1 для победы над Psycho Mantis?",
+            "categoryId": 3,
+            "difficultyId": 3
+        },
+        {
+            "id": 121,
+            "text": "Какой расой НЕ можно играть в Mass Effect: Andromeda?",
+            "categoryId": 3,
+            "difficultyId": 2
+        },
+        {
+            "id": 122,
+            "text": "Какое оружие НЕльзя модифицировать в Mass Effect 2?",
+            "categoryId": 3,
+            "difficultyId": 3
+        },
+        {
+            "id": 123,
+            "text": "Где в Fallout: New Vegas можно найти уникальный миниган 'С-Звёздочка'?",
+            "categoryId": 3,
+            "difficultyId": 2
+        },
+        {
+            "id": 124,
+            "text": "Какой перк в Fallout 4 позволяет стрелять через союзников без урона?",
+            "categoryId": 3,
+            "difficultyId": 1
+        },
+        {
+            "id": 125,
+            "text": "Какой актёр сыграл сразу две роли в 'Криминальном чтиве'?",
+            "categoryId": 3,
+            "difficultyId": 3
+        },
+        {
+            "id": 126,
+            "text": "Какой фильм Тарантино начинается с фразы: 'Ты ведь знаешь, что они называют четвертьфунтовым с сыром в Париже?'",
+            "categoryId": 3,
+            "difficultyId": 1
+        },
+        {
+            "id": 127,
+            "text": "Какая песня звучит в сцене битвы с 'Безумным Максом' в Fallout 4?",
+            "categoryId": 3,
+            "difficultyId": 2
+        },
+        {
+            "id": 128,
+            "text": "Какой персонаж Mass Effect цитирует Тарантино: 'Здесь ты либо 20 минут впереди, либо 20 лет позади'?",
+            "categoryId": 3,
+            "difficultyId": 3
+        },
+        {
+            "id": 129,
+            "text": "Какой фильм Тарантино вдохновил создателей Fallout на стиль 'ретро-футуризма'?",
+            "categoryId": 3,
+            "difficultyId": 2
+        },
+        {
+            "id": 130,
+            "text": "Какое оружие из Fallout появляется в фильме 'Доказательство смерти' Тарантино?",
+            "categoryId": 3,
+            "difficultyId": 3
+        }
+    ]
+
+}

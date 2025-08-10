@@ -1,0 +1,73 @@
+{
+    "@@locale": "ru",
+    "error": "Ошибка",
+    "@error": {},
+    "routeNotFound": "Путь не найден",
+    "@routeNotFound": {},
+    "backTo": "Вернуться назад",
+    "@backTo": {},
+    "loginScreenTitle": "Вход",
+    "@loginScreenTitle": {},
+    "scoreScreenTitle": "Рекорды",
+    "@scoreScreenTitle": {},
+    "quizScreenTitle": "Игра",
+    "@quizScreenTitle": {},
+    "menuScreenTitle": "Главное меню",
+    "@menuScreenTitle": {},
+    "loginDialogPasswordHint": "Пароль",
+    "@loginDialogPasswordHint": {},
+    "loginDialogLoginHint": "Логин",
+    "@loginDialogLoginHint": {},
+    "loginDialogDescription": "Введите пароль для входа в профиль.",
+    "@loginDialogDescription": {},
+    "registerDialogDescription": "Введите имя профиля и пароль для создания.",
+    "@registerDialogDescription": {},
+    "rulesTitle": "Правила",
+    "@rulesTitle": {},
+    "rulesDescription": "В игре требуется отвечать на вопросы. В каждом вопросе представлены описание вопроса и несколько ответов, среди которых только один является верным. Игра допускает совершение двух ошибок, однако на третью следует завершение игры и занесение результатов в таблицу лидеров. За каждый отвеченный вопрос начисляется опыт. От сложности вопроса зависит и вознаграждение.",
+    "@rulesDescription": {},
+    "addProfile": "Новый профиль",
+    "@addProfile": {},
+    "logInButton": "Войти",
+    "@logInButton": {},
+    "addProdileButton": "Создать профиль",
+    "@addProdileButton": {},
+    "incorrectPassword": "Неверный пароль",
+    "@incorrectPassword": {},
+    "existingLoginName": "Такой логин уже существует",
+    "@existingLoginName": {},
+    "selectProfileTitle": "Выберите профиль:",
+    "@selectProfileTitle": {},
+    "logoutButton": "Выйти",
+    "@logoutButton": {},
+    "logoutDialogDescription": "Вы уверены, что хотите выйти из профиля?",
+    "@logoutDialogDescription": {},
+    "startGameButton": "Начать игру",
+    "@startGameButton": {},
+    "leadersButton": "Лидеры",
+    "@leadersButton": {},
+    "quizExitWarning": "Если вы выйдете, то игра прервется и результаты будут занесены в таблицу лидеров. Вы уверены?",
+    "@quizExitWarning": {},
+    "quizExitWarningButton": "Выйти",
+    "@quizExitWarningButton": {},
+    "quizLossDescription": "Вы исчерпали попытки.",
+    "@quizLossDescription": {},
+    "quizLossResult": "Ваш счет: {count}",
+    "@quizLossResult": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "quizMissCountTitle": "Осталось попыток: {count}",
+    "@quizMissCountTitle": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "quizQuestionEnd": "You are a great guy! All questions are over, you are invincible...",
+    "@quizQuestionEnd": {}
+}

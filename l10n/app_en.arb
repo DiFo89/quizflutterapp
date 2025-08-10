@@ -1,0 +1,73 @@
+{
+    "@@locale": "en",
+    "error": "Error",
+    "@error": {},
+    "routeNotFound": "Route not found",
+    "@routeNotFound": {},
+    "backTo": "Back to",
+    "@backTo": {},
+    "loginScreenTitle": "Login",
+    "@loginScreenTitle": {},
+    "scoreScreenTitle": "Scores",
+    "@scoreScreenTitle": {},
+    "quizScreenTitle": "Quiz",
+    "@quizScreenTitle": {},
+    "menuScreenTitle": "Main menu",
+    "@menuScreenTitle": {},
+    "loginDialogPasswordHint": "Password",
+    "@loginDialogPasswordHint": {},
+    "loginDialogLoginHint": "Login",
+    "@loginDialogLoginHint": {},
+    "loginDialogDescription": "Enter your password to log into your profile.",
+    "@loginDialogDescription": {},
+    "registerDialogDescription": "Enter your profile name and password to create it.",
+    "@registerDialogDescription": {},
+    "rulesTitle": "Rules",
+    "@rulesTitle": {},
+    "rulesDescription": "The game requires answering questions. Each question contains a description of the question and several answers, of which only one is correct. The game allows two mistakes, but the third one ends the game and the results are entered into the leaderboard. For each answered question, experience is awarded. The reward depends on the complexity of the question.",
+    "@rulesDescription": {},
+    "addProfile": "Add new profile",
+    "@addProfile": {},
+    "logInButton": "Log in",
+    "@logInButton": {},
+    "addProdileButton": "Create Profile",
+    "@addProdileButton": {},
+    "incorrectPassword": "This password is incorrect",
+    "@incorrectPassword": {},
+    "existingLoginName": "This login has already exist",
+    "@existingLoginName": {},
+    "selectProfileTitle": "Select profile:",
+    "@selectProfileTitle": {},
+    "logoutButton": "Log out",
+    "@logoutButton": {},
+    "logoutDialogDescription": "Are you sure you want to log out?",
+    "@logoutDialogDescription": {},
+    "startGameButton": "Start game",
+    "@startGameButton": {},
+    "leadersButton": "Leaders",
+    "@leadersButton": {},
+    "quizExitWarning": "If you exit, the game will be interrupted and the results will be recorded on the leaderboard. Are you sure?",
+    "@quizExitWarning": {},
+    "quizExitWarningButton": "Exit",
+    "@quizExitWarningButton": {},
+    "quizLossDescription": "You have exhausted your attempts.",
+    "@quizLossDescription": {},
+    "quizLossResult": "Your account: {count}",
+    "@quizLossResult": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "quizMissCountTitle": "Remaining attempts: {count}",
+    "@quizMissCountTitle": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "quizQuestionEnd": "Вы большой молодец! Все вопросы закончились, вы непобедимы...",
+    "@quizQuestionEnd": {}
+}

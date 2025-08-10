@@ -1,0 +1,2170 @@
+{
+    "answers": [
+        {
+            "id": 1,
+            "text": "Нил",
+            "isRight": false,
+            "questionId": 1
+        },
+        {
+            "id": 2,
+            "text": "Амазонка",
+            "isRight": false,
+            "questionId": 1
+        },
+        {
+            "id": 3,
+            "text": "Янцзы",
+            "isRight": false,
+            "questionId": 1
+        },
+        {
+            "id": 4,
+            "text": "Миссисипи",
+            "isRight": false,
+            "questionId": 1
+        },
+        {
+            "id": 5,
+            "text": "Нил-Амазонка (спорный вопрос)",
+            "isRight": true,
+            "questionId": 1
+        },
+        {
+            "id": 6,
+            "text": "Париж",
+            "isRight": true,
+            "questionId": 2
+        },
+        {
+            "id": 7,
+            "text": "Лондон",
+            "isRight": false,
+            "questionId": 2
+        },
+        {
+            "id": 8,
+            "text": "Берлин",
+            "isRight": false,
+            "questionId": 2
+        },
+        {
+            "id": 9,
+            "text": "Тихий",
+            "isRight": true,
+            "questionId": 3
+        },
+        {
+            "id": 10,
+            "text": "Атлантический",
+            "isRight": false,
+            "questionId": 3
+        },
+        {
+            "id": 11,
+            "text": "Сахара",
+            "isRight": true,
+            "questionId": 4
+        },
+        {
+            "id": 12,
+            "text": "Гоби",
+            "isRight": false,
+            "questionId": 4
+        },
+        {
+            "id": 13,
+            "text": "Калахари",
+            "isRight": false,
+            "questionId": 4
+        },
+        {
+            "id": 14,
+            "text": "Гибралтарский",
+            "isRight": true,
+            "questionId": 5
+        },
+        {
+            "id": 15,
+            "text": "Босфор",
+            "isRight": false,
+            "questionId": 5
+        },
+        {
+            "id": 16,
+            "text": "Канада",
+            "isRight": true,
+            "questionId": 6
+        },
+        {
+            "id": 17,
+            "text": "Россия",
+            "isRight": false,
+            "questionId": 6
+        },
+        {
+            "id": 18,
+            "text": "Австралия",
+            "isRight": false,
+            "questionId": 6
+        },
+        {
+            "id": 19,
+            "text": "Чили",
+            "isRight": true,
+            "questionId": 7
+        },
+        {
+            "id": 20,
+            "text": "Перу",
+            "isRight": false,
+            "questionId": 7
+        },
+        {
+            "id": 21,
+            "text": "Анхель",
+            "isRight": true,
+            "questionId": 8
+        },
+        {
+            "id": 22,
+            "text": "Ниагарский",
+            "isRight": false,
+            "questionId": 8
+        },
+        {
+            "id": 23,
+            "text": "Виктория",
+            "isRight": false,
+            "questionId": 8
+        },
+        {
+            "id": 24,
+            "text": "Байкал",
+            "isRight": true,
+            "questionId": 9
+        },
+        {
+            "id": 25,
+            "text": "Танганьика",
+            "isRight": false,
+            "questionId": 9
+        },
+        {
+            "id": 26,
+            "text": "Ла-Пас",
+            "isRight": false,
+            "questionId": 10
+        },
+        {
+            "id": 27,
+            "text": "Кито",
+            "isRight": true,
+            "questionId": 10
+        },
+        {
+            "id": 28,
+            "text": "Босфор",
+            "isRight": true,
+            "questionId": 11
+        },
+        {
+            "id": 29,
+            "text": "Магелланов",
+            "isRight": false,
+            "questionId": 11
+        },
+        {
+            "id": 30,
+            "text": "1616",
+            "isRight": true,
+            "questionId": 12
+        },
+        {
+            "id": 31,
+            "text": "1492",
+            "isRight": false,
+            "questionId": 12
+        },
+        {
+            "id": 32,
+            "text": "Чимборасо",
+            "isRight": true,
+            "questionId": 13
+        },
+        {
+            "id": 33,
+            "text": "Эверест",
+            "isRight": false,
+            "questionId": 13
+        },
+        {
+            "id": 34,
+            "text": "Килауэа",
+            "isRight": true,
+            "questionId": 14
+        },
+        {
+            "id": 35,
+            "text": "Этна",
+            "isRight": false,
+            "questionId": 14
+        },
+        {
+            "id": 36,
+            "text": "Франция",
+            "isRight": true,
+            "questionId": 15
+        },
+        {
+            "id": 37,
+            "text": "США",
+            "isRight": false,
+            "questionId": 15
+        },
+        {
+            "id": 38,
+            "text": "Россия",
+            "isRight": false,
+            "questionId": 15
+        },
+        {
+            "id": 39,
+            "text": "Аравийский",
+            "isRight": false,
+            "questionId": 16
+        },
+        {
+            "id": 40,
+            "text": "Индостан",
+            "isRight": false,
+            "questionId": 16
+        },
+        {
+            "id": 41,
+            "text": "Скандинавский",
+            "isRight": false,
+            "questionId": 16
+        },
+        {
+            "id": 42,
+            "text": "Аравийский",
+            "isRight": true,
+            "questionId": 16
+        },
+        {
+            "id": 43,
+            "text": "Саргассово",
+            "isRight": true,
+            "questionId": 17
+        },
+        {
+            "id": 44,
+            "text": "Красное",
+            "isRight": false,
+            "questionId": 17
+        },
+        {
+            "id": 45,
+            "text": "Австралия",
+            "isRight": true,
+            "questionId": 18
+        },
+        {
+            "id": 46,
+            "text": "Мексика",
+            "isRight": false,
+            "questionId": 18
+        },
+        {
+            "id": 47,
+            "text": "Стамбул",
+            "isRight": true,
+            "questionId": 19
+        },
+        {
+            "id": 48,
+            "text": "Каир",
+            "isRight": false,
+            "questionId": 19
+        },
+        {
+            "id": 49,
+            "text": "Боливия",
+            "isRight": true,
+            "questionId": 20
+        },
+        {
+            "id": 50,
+            "text": "Швейцария",
+            "isRight": false,
+            "questionId": 20
+        },
+        {
+            "id": 51,
+            "text": "Гренландия",
+            "isRight": true,
+            "questionId": 21
+        },
+        {
+            "id": 52,
+            "text": "Мадагаскар",
+            "isRight": false,
+            "questionId": 21
+        },
+        {
+            "id": 53,
+            "text": "Дунай",
+            "isRight": true,
+            "questionId": 22
+        },
+        {
+            "id": 54,
+            "text": "Нил",
+            "isRight": false,
+            "questionId": 22
+        },
+        {
+            "id": 55,
+            "text": "Байкал",
+            "isRight": false,
+            "questionId": 23
+        },
+        {
+            "id": 56,
+            "text": "Верхнее",
+            "isRight": true,
+            "questionId": 23
+        },
+        {
+            "id": 57,
+            "text": "Санкт-Петербург",
+            "isRight": true,
+            "questionId": 24
+        },
+        {
+            "id": 58,
+            "text": "Осло",
+            "isRight": false,
+            "questionId": 24
+        },
+        {
+            "id": 59,
+            "text": "ЮАР",
+            "isRight": true,
+            "questionId": 25
+        },
+        {
+            "id": 60,
+            "text": "Индия",
+            "isRight": false,
+            "questionId": 25
+        },
+        {
+            "id": 61,
+            "text": "Тоба",
+            "isRight": true,
+            "questionId": 26
+        },
+        {
+            "id": 62,
+            "text": "Кракатау",
+            "isRight": false,
+            "questionId": 26
+        },
+        {
+            "id": 63,
+            "text": "Китай",
+            "isRight": true,
+            "questionId": 27
+        },
+        {
+            "id": 64,
+            "text": "Россия",
+            "isRight": false,
+            "questionId": 27
+        },
+        {
+            "id": 65,
+            "text": "Игуасу",
+            "isRight": true,
+            "questionId": 28
+        },
+        {
+            "id": 66,
+            "text": "Виктория",
+            "isRight": false,
+            "questionId": 28
+        },
+        {
+            "id": 67,
+            "text": "1820",
+            "isRight": true,
+            "questionId": 29
+        },
+        {
+            "id": 68,
+            "text": "1773",
+            "isRight": false,
+            "questionId": 29
+        },
+        {
+            "id": 69,
+            "text": "Титикака",
+            "isRight": true,
+            "questionId": 30
+        },
+        {
+            "id": 70,
+            "text": "Иссык-Куль",
+            "isRight": false,
+            "questionId": 30
+        },
+        {
+            "id": 71,
+            "text": "Босфор",
+            "isRight": true,
+            "questionId": 31
+        },
+        {
+            "id": 72,
+            "text": "Дарданеллы",
+            "isRight": false,
+            "questionId": 31
+        },
+        {
+            "id": 73,
+            "text": "Вильнюс (Литва)",
+            "isRight": false,
+            "questionId": 32
+        },
+        {
+            "id": 74,
+            "text": "Рахов (Украина)",
+            "isRight": false,
+            "questionId": 32
+        },
+        {
+            "id": 75,
+            "text": "Сумы (Польша)",
+            "isRight": true,
+            "questionId": 32
+        },
+        {
+            "id": 76,
+            "text": "Суринам",
+            "isRight": true,
+            "questionId": 33
+        },
+        {
+            "id": 77,
+            "text": "Уругвай",
+            "isRight": false,
+            "questionId": 33
+        },
+        {
+            "id": 78,
+            "text": "Огненная Земля (Аргентина/Чили)",
+            "isRight": true,
+            "questionId": 34
+        },
+        {
+            "id": 79,
+            "text": "Шпицберген",
+            "isRight": false,
+            "questionId": 34
+        },
+        {
+            "id": 80,
+            "text": "Озеро Туркана",
+            "isRight": true,
+            "questionId": 35
+        },
+        {
+            "id": 81,
+            "text": "Озеро Чад",
+            "isRight": false,
+            "questionId": 35
+        },
+        {
+            "id": 82,
+            "text": "Веллингтон (Новая Зеландия)",
+            "isRight": true,
+            "questionId": 36
+        },
+        {
+            "id": 83,
+            "text": "Канберра (Австралия)",
+            "isRight": false,
+            "questionId": 36
+        },
+        {
+            "id": 84,
+            "text": "Конго",
+            "isRight": true,
+            "questionId": 37
+        },
+        {
+            "id": 85,
+            "text": "Амазонка",
+            "isRight": false,
+            "questionId": 37
+        },
+        {
+            "id": 86,
+            "text": "1852",
+            "isRight": true,
+            "questionId": 38
+        },
+        {
+            "id": 87,
+            "text": "1905",
+            "isRight": false,
+            "questionId": 38
+        },
+        {
+            "id": 88,
+            "text": "Гоби",
+            "isRight": false,
+            "questionId": 39
+        },
+        {
+            "id": 89,
+            "text": "Антарктическая пустыня",
+            "isRight": true,
+            "questionId": 39
+        },
+        {
+            "id": 90,
+            "text": "Сокотра (Йемен)",
+            "isRight": false,
+            "questionId": 40
+        },
+        {
+            "id": 91,
+            "text": "Сейшельские острова",
+            "isRight": false,
+            "questionId": 40
+        },
+        {
+            "id": 92,
+            "text": "Остров Сокотра",
+            "isRight": true,
+            "questionId": 40
+        },
+        {
+            "id": 93,
+            "text": "1939",
+            "isRight": true,
+            "questionId": 41
+        },
+        {
+            "id": 94,
+            "text": "1941",
+            "isRight": false,
+            "questionId": 41
+        },
+        {
+            "id": 95,
+            "text": "Джордж Вашингтон",
+            "isRight": true,
+            "questionId": 42
+        },
+        {
+            "id": 96,
+            "text": "Авраам Линкольн",
+            "isRight": false,
+            "questionId": 42
+        },
+        {
+            "id": 97,
+            "text": "Иван IV Грозный",
+            "isRight": true,
+            "questionId": 43
+        },
+        {
+            "id": 98,
+            "text": "Пётр I",
+            "isRight": false,
+            "questionId": 43
+        },
+        {
+            "id": 99,
+            "text": "988",
+            "isRight": true,
+            "questionId": 44
+        },
+        {
+            "id": 100,
+            "text": "1054",
+            "isRight": false,
+            "questionId": 44
+        },
+        {
+            "id": 101,
+            "text": "Сталинградская битва",
+            "isRight": true,
+            "questionId": 45
+        },
+        {
+            "id": 102,
+            "text": "Курская дуга",
+            "isRight": false,
+            "questionId": 45
+        },
+        {
+            "id": 103,
+            "text": "Томас Джефферсон",
+            "isRight": true,
+            "questionId": 46
+        },
+        {
+            "id": 104,
+            "text": "Бенджамин Франклин",
+            "isRight": false,
+            "questionId": 46
+        },
+        {
+            "id": 105,
+            "text": "Помпеи",
+            "isRight": true,
+            "questionId": 47
+        },
+        {
+            "id": 106,
+            "text": "Карфаген",
+            "isRight": false,
+            "questionId": 47
+        },
+        {
+            "id": 107,
+            "text": "476",
+            "isRight": true,
+            "questionId": 48
+        },
+        {
+            "id": 108,
+            "text": "410",
+            "isRight": false,
+            "questionId": 48
+        },
+        {
+            "id": 109,
+            "text": "Николай II",
+            "isRight": true,
+            "questionId": 49
+        },
+        {
+            "id": 110,
+            "text": "Александр III",
+            "isRight": false,
+            "questionId": 49
+        },
+        {
+            "id": 111,
+            "text": "Инки",
+            "isRight": true,
+            "questionId": 50
+        },
+        {
+            "id": 112,
+            "text": "Ацтеки",
+            "isRight": false,
+            "questionId": 50
+        },
+        {
+            "id": 113,
+            "text": "Русская Правда",
+            "isRight": true,
+            "questionId": 51
+        },
+        {
+            "id": 114,
+            "text": "Соборное Уложение",
+            "isRight": false,
+            "questionId": 51
+        },
+        {
+            "id": 115,
+            "text": "Фернан Магеллан",
+            "isRight": true,
+            "questionId": 52
+        },
+        {
+            "id": 116,
+            "text": "Христофор Колумб",
+            "isRight": false,
+            "questionId": 52
+        },
+        {
+            "id": 117,
+            "text": "1215",
+            "isRight": true,
+            "questionId": 53
+        },
+        {
+            "id": 118,
+            "text": "1066",
+            "isRight": false,
+            "questionId": 53
+        },
+        {
+            "id": 119,
+            "text": "Багдад",
+            "isRight": true,
+            "questionId": 54
+        },
+        {
+            "id": 120,
+            "text": "Дамаск",
+            "isRight": false,
+            "questionId": 54
+        },
+        {
+            "id": 121,
+            "text": "Иоганн Гутенберг",
+            "isRight": true,
+            "questionId": 55
+        },
+        {
+            "id": 122,
+            "text": "Леонардо да Винчи",
+            "isRight": false,
+            "questionId": 55
+        },
+        {
+            "id": 123,
+            "text": "Взятие Бастилии",
+            "isRight": true,
+            "questionId": 56
+        },
+        {
+            "id": 124,
+            "text": "Казнь Людовика XVI",
+            "isRight": false,
+            "questionId": 56
+        },
+        {
+            "id": 125,
+            "text": "Константинополь",
+            "isRight": true,
+            "questionId": 57
+        },
+        {
+            "id": 126,
+            "text": "Афины",
+            "isRight": false,
+            "questionId": 57
+        },
+        {
+            "id": 127,
+            "text": "Дарий III",
+            "isRight": true,
+            "questionId": 58
+        },
+        {
+            "id": 128,
+            "text": "Ксеркс I",
+            "isRight": false,
+            "questionId": 58
+        },
+        {
+            "id": 129,
+            "text": "1492",
+            "isRight": true,
+            "questionId": 59
+        },
+        {
+            "id": 130,
+            "text": "1501",
+            "isRight": false,
+            "questionId": 59
+        },
+        {
+            "id": 131,
+            "text": "Вестфальский мир",
+            "isRight": true,
+            "questionId": 60
+        },
+        {
+            "id": 132,
+            "text": "Утрехтский договор",
+            "isRight": false,
+            "questionId": 60
+        },
+        {
+            "id": 133,
+            "text": "Александр II",
+            "isRight": true,
+            "questionId": 61
+        },
+        {
+            "id": 134,
+            "text": "Николай I",
+            "isRight": false,
+            "questionId": 61
+        },
+        {
+            "id": 135,
+            "text": "1380",
+            "isRight": true,
+            "questionId": 62
+        },
+        {
+            "id": 136,
+            "text": "1240",
+            "isRight": false,
+            "questionId": 62
+        },
+        {
+            "id": 137,
+            "text": "Османская империя",
+            "isRight": false,
+            "questionId": 63
+        },
+        {
+            "id": 138,
+            "text": "Великобритания",
+            "isRight": true,
+            "questionId": 63
+        },
+        {
+            "id": 139,
+            "text": "Октавиан Август",
+            "isRight": true,
+            "questionId": 64
+        },
+        {
+            "id": 140,
+            "text": "Юлий Цезарь",
+            "isRight": false,
+            "questionId": 64
+        },
+        {
+            "id": 141,
+            "text": "Протекторат Кромвеля",
+            "isRight": true,
+            "questionId": 65
+        },
+        {
+            "id": 142,
+            "text": "Тюдоровская эпоха",
+            "isRight": false,
+            "questionId": 65
+        },
+        {
+            "id": 143,
+            "text": "Убийство эрцгерцога Франца Фердинанда",
+            "isRight": true,
+            "questionId": 66
+        },
+        {
+            "id": 144,
+            "text": "Бомбардировка Лондона",
+            "isRight": false,
+            "questionId": 66
+        },
+        {
+            "id": 145,
+            "text": "Никита Хрущёв",
+            "isRight": true,
+            "questionId": 67
+        },
+        {
+            "id": 146,
+            "text": "Леонид Брежнев",
+            "isRight": false,
+            "questionId": 67
+        },
+        {
+            "id": 147,
+            "text": "Сарай-Бату",
+            "isRight": true,
+            "questionId": 68
+        },
+        {
+            "id": 148,
+            "text": "Булгар",
+            "isRight": false,
+            "questionId": 68
+        },
+        {
+            "id": 149,
+            "text": "1861",
+            "isRight": true,
+            "questionId": 69
+        },
+        {
+            "id": 150,
+            "text": "1881",
+            "isRight": false,
+            "questionId": 69
+        },
+        {
+            "id": 151,
+            "text": "Иван IV Грозный",
+            "isRight": false,
+            "questionId": 70
+        },
+        {
+            "id": 152,
+            "text": "Иван III",
+            "isRight": true,
+            "questionId": 70
+        },
+        {
+            "id": 153,
+            "text": "Полтавская битва",
+            "isRight": true,
+            "questionId": 71
+        },
+        {
+            "id": 154,
+            "text": "Бородинское сражение",
+            "isRight": false,
+            "questionId": 71
+        },
+        {
+            "id": 155,
+            "text": "Ледовое побоище",
+            "isRight": false,
+            "questionId": 71
+        },
+        {
+            "id": 156,
+            "text": "Гангутское сражение",
+            "isRight": false,
+            "questionId": 71
+        },
+        {
+            "id": 157,
+            "text": "Куликовская битва",
+            "isRight": false,
+            "questionId": 71
+        },
+        {
+            "id": 158,
+            "text": "Пётр III",
+            "isRight": false,
+            "questionId": 72
+        },
+        {
+            "id": 159,
+            "text": "Екатерина I",
+            "isRight": false,
+            "questionId": 72
+        },
+        {
+            "id": 160,
+            "text": "Павел I",
+            "isRight": false,
+            "questionId": 72
+        },
+        {
+            "id": 161,
+            "text": "Борис Годунов",
+            "isRight": true,
+            "questionId": 72
+        },
+        {
+            "id": 162,
+            "text": "Александр I",
+            "isRight": false,
+            "questionId": 72
+        },
+        {
+            "id": 163,
+            "text": "Портсмутский мир",
+            "isRight": true,
+            "questionId": 73
+        },
+        {
+            "id": 164,
+            "text": "Брестский мир",
+            "isRight": false,
+            "questionId": 73
+        },
+        {
+            "id": 165,
+            "text": "Тильзитский мир",
+            "isRight": false,
+            "questionId": 73
+        },
+        {
+            "id": 166,
+            "text": "Ништадтский мир",
+            "isRight": false,
+            "questionId": 73
+        },
+        {
+            "id": 167,
+            "text": "Парижский мир",
+            "isRight": false,
+            "questionId": 73
+        },
+        {
+            "id": 168,
+            "text": "1825",
+            "isRight": true,
+            "questionId": 74
+        },
+        {
+            "id": 169,
+            "text": "1812",
+            "isRight": false,
+            "questionId": 74
+        },
+        {
+            "id": 170,
+            "text": "1861",
+            "isRight": false,
+            "questionId": 74
+        },
+        {
+            "id": 171,
+            "text": "1799",
+            "isRight": false,
+            "questionId": 74
+        },
+        {
+            "id": 172,
+            "text": "1848",
+            "isRight": false,
+            "questionId": 74
+        },
+        {
+            "id": 173,
+            "text": "Никомедия",
+            "isRight": true,
+            "questionId": 75
+        },
+        {
+            "id": 174,
+            "text": "Афины",
+            "isRight": false,
+            "questionId": 75
+        },
+        {
+            "id": 175,
+            "text": "Рим",
+            "isRight": false,
+            "questionId": 75
+        },
+        {
+            "id": 176,
+            "text": "Александрия",
+            "isRight": false,
+            "questionId": 75
+        },
+        {
+            "id": 177,
+            "text": "Эфес",
+            "isRight": false,
+            "questionId": 75
+        },
+        {
+            "id": 178,
+            "text": "Н.М. Карамзин",
+            "isRight": true,
+            "questionId": 76
+        },
+        {
+            "id": 179,
+            "text": "В.О. Ключевский",
+            "isRight": false,
+            "questionId": 76
+        },
+        {
+            "id": 180,
+            "text": "С.М. Соловьёв",
+            "isRight": false,
+            "questionId": 76
+        },
+        {
+            "id": 181,
+            "text": "Л.Н. Гумилёв",
+            "isRight": false,
+            "questionId": 76
+        },
+        {
+            "id": 182,
+            "text": "Н.И. Костомаров",
+            "isRight": false,
+            "questionId": 76
+        },
+        {
+            "id": 183,
+            "text": "Восстание Спартака",
+            "isRight": false,
+            "questionId": 77
+        },
+        {
+            "id": 184,
+            "text": "Падение Западной Римской империи",
+            "isRight": false,
+            "questionId": 77
+        },
+        {
+            "id": 185,
+            "text": "Крещение Руси",
+            "isRight": false,
+            "questionId": 77
+        },
+        {
+            "id": 186,
+            "text": "Походы Александра Македонского",
+            "isRight": true,
+            "questionId": 77
+        },
+        {
+            "id": 187,
+            "text": "Великая Китайская стена",
+            "isRight": false,
+            "questionId": 77
+        },
+        {
+            "id": 188,
+            "text": "Спутник-1",
+            "isRight": true,
+            "questionId": 78
+        },
+        {
+            "id": 189,
+            "text": "Восток-1",
+            "isRight": false,
+            "questionId": 78
+        },
+        {
+            "id": 190,
+            "text": "Союз-1",
+            "isRight": false,
+            "questionId": 78
+        },
+        {
+            "id": 191,
+            "text": "Луна-1",
+            "isRight": false,
+            "questionId": 78
+        },
+        {
+            "id": 192,
+            "text": "Протон-1",
+            "isRight": false,
+            "questionId": 78
+        },
+        {
+            "id": 193,
+            "text": "Л.Д. Троцкий",
+            "isRight": false,
+            "questionId": 79
+        },
+        {
+            "id": 194,
+            "text": "М.В. Фрунзе",
+            "isRight": false,
+            "questionId": 79
+        },
+        {
+            "id": 195,
+            "text": "И.В. Сталин",
+            "isRight": false,
+            "questionId": 79
+        },
+        {
+            "id": 196,
+            "text": "С.М. Будённый",
+            "isRight": false,
+            "questionId": 79
+        },
+        {
+            "id": 197,
+            "text": "Л.Д. Троцкий (как председатель РВСР)",
+            "isRight": true,
+            "questionId": 79
+        },
+        {
+            "id": 198,
+            "text": "1939",
+            "isRight": true,
+            "questionId": 80
+        },
+        {
+            "id": 199,
+            "text": "1941",
+            "isRight": false,
+            "questionId": 80
+        },
+        {
+            "id": 200,
+            "text": "1933",
+            "isRight": false,
+            "questionId": 80
+        },
+        {
+            "id": 201,
+            "text": "1922",
+            "isRight": false,
+            "questionId": 80
+        },
+        {
+            "id": 202,
+            "text": "1945",
+            "isRight": false,
+            "questionId": 80
+        },
+        {
+            "id": 203,
+            "text": "Титаник",
+            "isRight": true,
+            "questionId": 81
+        },
+        {
+            "id": 204,
+            "text": "Аватар",
+            "isRight": false,
+            "questionId": 81
+        },
+        {
+            "id": 205,
+            "text": "Пираты Карибского моря",
+            "isRight": false,
+            "questionId": 81
+        },
+        {
+            "id": 206,
+            "text": "Форест Гамп",
+            "isRight": true,
+            "questionId": 82
+        },
+        {
+            "id": 207,
+            "text": "Дженни",
+            "isRight": false,
+            "questionId": 82
+        },
+        {
+            "id": 208,
+            "text": "Лейтенант Дан",
+            "isRight": false,
+            "questionId": 82
+        },
+        {
+            "id": 209,
+            "text": "Властелин Колец",
+            "isRight": false,
+            "questionId": 83
+        },
+        {
+            "id": 210,
+            "text": "Хоббит",
+            "isRight": false,
+            "questionId": 83
+        },
+        {
+            "id": 211,
+            "text": "Братство Кольца",
+            "isRight": true,
+            "questionId": 83
+        },
+        {
+            "id": 212,
+            "text": "Uptown Funk",
+            "isRight": true,
+            "questionId": 84
+        },
+        {
+            "id": 213,
+            "text": "Happy",
+            "isRight": false,
+            "questionId": 84
+        },
+        {
+            "id": 214,
+            "text": "Despacito",
+            "isRight": false,
+            "questionId": 84
+        },
+        {
+            "id": 215,
+            "text": "Империя наносит ответный удар",
+            "isRight": true,
+            "questionId": 85
+        },
+        {
+            "id": 216,
+            "text": "Новая надежда",
+            "isRight": false,
+            "questionId": 85
+        },
+        {
+            "id": 217,
+            "text": "Возвращение джедая",
+            "isRight": false,
+            "questionId": 85
+        },
+        {
+            "id": 218,
+            "text": "Queen",
+            "isRight": false,
+            "questionId": 86
+        },
+        {
+            "id": 219,
+            "text": "The Beatles",
+            "isRight": false,
+            "questionId": 86
+        },
+        {
+            "id": 220,
+            "text": "Pink Floyd",
+            "isRight": false,
+            "questionId": 86
+        },
+        {
+            "id": 221,
+            "text": "Led Zeppelin",
+            "isRight": false,
+            "questionId": 86
+        },
+        {
+            "id": 222,
+            "text": "Bohemian Rhapsody",
+            "isRight": true,
+            "questionId": 86
+        },
+        {
+            "id": 223,
+            "text": "Стражи Галактики",
+            "isRight": true,
+            "questionId": 87
+        },
+        {
+            "id": 224,
+            "text": "Звёздные войны",
+            "isRight": false,
+            "questionId": 87
+        },
+        {
+            "id": 225,
+            "text": "Доктор Кто",
+            "isRight": false,
+            "questionId": 87
+        },
+        {
+            "id": 226,
+            "text": "Doom",
+            "isRight": true,
+            "questionId": 88
+        },
+        {
+            "id": 227,
+            "text": "Halo",
+            "isRight": false,
+            "questionId": 88
+        },
+        {
+            "id": 228,
+            "text": "Mass Effect",
+            "isRight": false,
+            "questionId": 88
+        },
+        {
+            "id": 229,
+            "text": "Игра престолов",
+            "isRight": false,
+            "questionId": 88
+        },
+        {
+            "id": 230,
+            "text": "Брат 2",
+            "isRight": true,
+            "questionId": 89
+        },
+        {
+            "id": 231,
+            "text": "Левиафан",
+            "isRight": false,
+            "questionId": 89
+        },
+        {
+            "id": 232,
+            "text": "Метро",
+            "isRight": false,
+            "questionId": 89
+        },
+        {
+            "id": 233,
+            "text": "Smoke on the Water",
+            "isRight": true,
+            "questionId": 90
+        },
+        {
+            "id": 234,
+            "text": "Highway to Hell",
+            "isRight": false,
+            "questionId": 90
+        },
+        {
+            "id": 235,
+            "text": "Back in Black",
+            "isRight": false,
+            "questionId": 90
+        },
+        {
+            "id": 236,
+            "text": "Форсаж",
+            "isRight": false,
+            "questionId": 91
+        },
+        {
+            "id": 237,
+            "text": "Крепкий орешек",
+            "isRight": false,
+            "questionId": 91
+        },
+        {
+            "id": 238,
+            "text": "Один дома",
+            "isRight": false,
+            "questionId": 91
+        },
+        {
+            "id": 239,
+            "text": "Малыш на драйве",
+            "isRight": true,
+            "questionId": 91
+        },
+        {
+            "id": 240,
+            "text": "Танос",
+            "isRight": true,
+            "questionId": 92
+        },
+        {
+            "id": 241,
+            "text": "Дарт Вейдер",
+            "isRight": false,
+            "questionId": 92
+        },
+        {
+            "id": 242,
+            "text": "Джокер",
+            "isRight": false,
+            "questionId": 92
+        },
+        {
+            "id": 243,
+            "text": "Minecraft",
+            "isRight": true,
+            "questionId": 93
+        },
+        {
+            "id": 244,
+            "text": "Roblox",
+            "isRight": false,
+            "questionId": 93
+        },
+        {
+            "id": 245,
+            "text": "Terraria",
+            "isRight": false,
+            "questionId": 93
+        },
+        {
+            "id": 246,
+            "text": "Can't Stop the Feeling!",
+            "isRight": false,
+            "questionId": 94
+        },
+        {
+            "id": 247,
+            "text": "Fly Me to the Moon",
+            "isRight": false,
+            "questionId": 94
+        },
+        {
+            "id": 248,
+            "text": "Blue Moon",
+            "isRight": false,
+            "questionId": 94
+        },
+        {
+            "id": 249,
+            "text": "Sugar Sugar",
+            "isRight": false,
+            "questionId": 94
+        },
+        {
+            "id": 250,
+            "text": "Can't Help Falling in Love",
+            "isRight": true,
+            "questionId": 94
+        },
+        {
+            "id": 251,
+            "text": "Назад в будущее",
+            "isRight": false,
+            "questionId": 95
+        },
+        {
+            "id": 252,
+            "text": "Грань будущего",
+            "isRight": false,
+            "questionId": 95
+        },
+        {
+            "id": 253,
+            "text": "Письма к Джульетте",
+            "isRight": false,
+            "questionId": 95
+        },
+        {
+            "id": 254,
+            "text": "Жена путешественника во времени",
+            "isRight": false,
+            "questionId": 95
+        },
+        {
+            "id": 255,
+            "text": "Реквием по мечте",
+            "isRight": true,
+            "questionId": 95
+        },
+        {
+            "id": 256,
+            "text": "Queen",
+            "isRight": true,
+            "questionId": 96
+        },
+        {
+            "id": 257,
+            "text": "The Rolling Stones",
+            "isRight": false,
+            "questionId": 96
+        },
+        {
+            "id": 258,
+            "text": "Led Zeppelin",
+            "isRight": false,
+            "questionId": 96
+        },
+        {
+            "id": 259,
+            "text": "The Beatles",
+            "isRight": false,
+            "questionId": 96
+        },
+        {
+            "id": 260,
+            "text": "Богемская рапсодия",
+            "isRight": true,
+            "questionId": 97
+        },
+        {
+            "id": 261,
+            "text": "Рокетмен",
+            "isRight": false,
+            "questionId": 97
+        },
+        {
+            "id": 262,
+            "text": "Звезда родилась",
+            "isRight": false,
+            "questionId": 97
+        },
+        {
+            "id": 263,
+            "text": "Во все тяжкие",
+            "isRight": true,
+            "questionId": 98
+        },
+        {
+            "id": 264,
+            "text": "Эйфория",
+            "isRight": false,
+            "questionId": 98
+        },
+        {
+            "id": 265,
+            "text": "Наркос",
+            "isRight": false,
+            "questionId": 98
+        },
+        {
+            "id": 266,
+            "text": "The Last of Us",
+            "isRight": true,
+            "questionId": 99
+        },
+        {
+            "id": 267,
+            "text": "Uncharted",
+            "isRight": false,
+            "questionId": 99
+        },
+        {
+            "id": 268,
+            "text": "God of War",
+            "isRight": false,
+            "questionId": 99
+        },
+        {
+            "id": 269,
+            "text": "Бойцовский клуб",
+            "isRight": true,
+            "questionId": 100
+        },
+        {
+            "id": 270,
+            "text": "Достать ножи",
+            "isRight": false,
+            "questionId": 100
+        },
+        {
+            "id": 271,
+            "text": "Бегущий по лезвию",
+            "isRight": false,
+            "questionId": 100
+        },
+        {
+            "id": 272,
+            "text": "Красный квадрат",
+            "isRight": false,
+            "questionId": 101
+        },
+        {
+            "id": 273,
+            "text": "Иероглиф 'Ожидание'",
+            "isRight": true,
+            "questionId": 101
+        },
+        {
+            "id": 274,
+            "text": "Кровавый след",
+            "isRight": false,
+            "questionId": 101
+        },
+        {
+            "id": 275,
+            "text": "Уильям Биркин",
+            "isRight": true,
+            "questionId": 102
+        },
+        {
+            "id": 276,
+            "text": "Альберт Вескер",
+            "isRight": false,
+            "questionId": 102
+        },
+        {
+            "id": 277,
+            "text": "GTA III",
+            "isRight": false,
+            "questionId": 103
+        },
+        {
+            "id": 278,
+            "text": "GTA: Vice City",
+            "isRight": true,
+            "questionId": 103
+        },
+        {
+            "id": 279,
+            "text": "Клаудия Вольф",
+            "isRight": false,
+            "questionId": 104
+        },
+        {
+            "id": 280,
+            "text": "Хизер Мэйсон",
+            "isRight": false,
+            "questionId": 104
+        },
+        {
+            "id": 281,
+            "text": "Дуглас Картленд",
+            "isRight": true,
+            "questionId": 104
+        },
+        {
+            "id": 282,
+            "text": "T-вирус",
+            "isRight": true,
+            "questionId": 105
+        },
+        {
+            "id": 283,
+            "text": "G-вирус",
+            "isRight": false,
+            "questionId": 105
+        },
+        {
+            "id": 284,
+            "text": "Плазменный резак",
+            "isRight": false,
+            "questionId": 106
+        },
+        {
+            "id": 285,
+            "text": "Золотой джетпак",
+            "isRight": false,
+            "questionId": 106
+        },
+        {
+            "id": 286,
+            "text": "Бесконечный РПГ",
+            "isRight": true,
+            "questionId": 106
+        },
+        {
+            "id": 287,
+            "text": "Сентралия (Пенсильвания)",
+            "isRight": true,
+            "questionId": 107
+        },
+        {
+            "id": 288,
+            "text": "Сайлент-Спрингс (вымышленный)",
+            "isRight": false,
+            "questionId": 107
+        },
+        {
+            "id": 289,
+            "text": "Джек Бейкер",
+            "isRight": true,
+            "questionId": 108
+        },
+        {
+            "id": 290,
+            "text": "Лукас Бейкер",
+            "isRight": false,
+            "questionId": 108
+        },
+        {
+            "id": 291,
+            "text": "The Big Score",
+            "isRight": false,
+            "questionId": 109
+        },
+        {
+            "id": 292,
+            "text": "Blitz Play",
+            "isRight": false,
+            "questionId": 109
+        },
+        {
+            "id": 293,
+            "text": "The Jewel Store Job",
+            "isRight": true,
+            "questionId": 109
+        },
+        {
+            "id": 294,
+            "text": "Абстрактный папаша",
+            "isRight": false,
+            "questionId": 110
+        },
+        {
+            "id": 295,
+            "text": "Маннекен",
+            "isRight": true,
+            "questionId": 110
+        },
+        {
+            "id": 296,
+            "text": "Медсестра",
+            "isRight": false,
+            "questionId": 110
+        },
+        {
+            "id": 297,
+            "text": "Sister Friede",
+            "isRight": true,
+            "questionId": 111
+        },
+        {
+            "id": 298,
+            "text": "Midir",
+            "isRight": false,
+            "questionId": 111
+        },
+        {
+            "id": 299,
+            "text": "Nameless King",
+            "isRight": false,
+            "questionId": 111
+        },
+        {
+            "id": 300,
+            "text": "Подключение к сети 'Хираль'",
+            "isRight": false,
+            "questionId": 112
+        },
+        {
+            "id": 301,
+            "text": "Рукопожатие с другим игроком",
+            "isRight": true,
+            "questionId": 112
+        },
+        {
+            "id": 302,
+            "text": "Уничтожение БТ",
+            "isRight": false,
+            "questionId": 112
+        },
+        {
+            "id": 303,
+            "text": "Mikiri Counter",
+            "isRight": false,
+            "questionId": 113
+        },
+        {
+            "id": 304,
+            "text": "Deflect",
+            "isRight": true,
+            "questionId": 113
+        },
+        {
+            "id": 305,
+            "text": "Kazuhira Miller",
+            "isRight": true,
+            "questionId": 114
+        },
+        {
+            "id": 306,
+            "text": "Revolver Ocelot",
+            "isRight": false,
+            "questionId": 114
+        },
+        {
+            "id": 307,
+            "text": "Rivers of Blood",
+            "isRight": false,
+            "questionId": 115
+        },
+        {
+            "id": 308,
+            "text": "Fingerprint Shield",
+            "isRight": false,
+            "questionId": 115
+        },
+        {
+            "id": 309,
+            "text": "Scythe with 'Pierce' skill",
+            "isRight": true,
+            "questionId": 115
+        },
+        {
+            "id": 310,
+            "text": "Задержка дыхания",
+            "isRight": true,
+            "questionId": 116
+        },
+        {
+            "id": 311,
+            "text": "Использование гранат с мочой",
+            "isRight": false,
+            "questionId": 116
+        },
+        {
+            "id": 312,
+            "text": "Isshin Ashina",
+            "isRight": true,
+            "questionId": 117
+        },
+        {
+            "id": 313,
+            "text": "Genichiro",
+            "isRight": false,
+            "questionId": 117
+        },
+        {
+            "id": 314,
+            "text": "Dark Sun Gwyndolin",
+            "isRight": true,
+            "questionId": 118
+        },
+        {
+            "id": 315,
+            "text": "Priscilla",
+            "isRight": false,
+            "questionId": 118
+        },
+        {
+            "id": 316,
+            "text": "Печатает чиральные бомбы",
+            "isRight": false,
+            "questionId": 119
+        },
+        {
+            "id": 317,
+            "text": "Создает оборудование из чиральной материи",
+            "isRight": true,
+            "questionId": 119
+        },
+        {
+            "id": 318,
+            "text": "13915 (частота контроллера)",
+            "isRight": false,
+            "questionId": 120
+        },
+        {
+            "id": 319,
+            "text": "Переключение порта контроллера",
+            "isRight": true,
+            "questionId": 120
+        },
+        {
+            "id": 320,
+            "text": "Ввод кода Konami",
+            "isRight": false,
+            "questionId": 120
+        },
+        {
+            "id": 321,
+            "text": "Азари",
+            "isRight": false,
+            "questionId": 121
+        },
+        {
+            "id": 322,
+            "text": "Турьянец",
+            "isRight": false,
+            "questionId": 121
+        },
+        {
+            "id": 323,
+            "text": "Кроган",
+            "isRight": false,
+            "questionId": 121
+        },
+        {
+            "id": 324,
+            "text": "Дрелл",
+            "isRight": true,
+            "questionId": 121
+        },
+        {
+            "id": 325,
+            "text": "Саларианец",
+            "isRight": false,
+            "questionId": 121
+        },
+        {
+            "id": 326,
+            "text": "M-8 Avenger",
+            "isRight": false,
+            "questionId": 122
+        },
+        {
+            "id": 327,
+            "text": "M-98 Widow",
+            "isRight": false,
+            "questionId": 122
+        },
+        {
+            "id": 328,
+            "text": "M-6 Carnifex",
+            "isRight": false,
+            "questionId": 122
+        },
+        {
+            "id": 329,
+            "text": "M-358 Talon",
+            "isRight": true,
+            "questionId": 122
+        },
+        {
+            "id": 330,
+            "text": "Лагерь Маккаррана",
+            "isRight": false,
+            "questionId": 123
+        },
+        {
+            "id": 331,
+            "text": "Склад Ван-Граффов",
+            "isRight": true,
+            "questionId": 123
+        },
+        {
+            "id": 332,
+            "text": "Дом Бенни",
+            "isRight": false,
+            "questionId": 123
+        },
+        {
+            "id": 333,
+            "text": "Лагерь Затонувших",
+            "isRight": false,
+            "questionId": 123
+        },
+        {
+            "id": 334,
+            "text": "Sniper",
+            "isRight": false,
+            "questionId": 124
+        },
+        {
+            "id": 335,
+            "text": "Penetrator",
+            "isRight": true,
+            "questionId": 124
+        },
+        {
+            "id": 336,
+            "text": "Awareness",
+            "isRight": false,
+            "questionId": 124
+        },
+        {
+            "id": 337,
+            "text": "Bloody Mess",
+            "isRight": false,
+            "questionId": 124
+        },
+        {
+            "id": 338,
+            "text": "Стив Бушеми",
+            "isRight": false,
+            "questionId": 125
+        },
+        {
+            "id": 339,
+            "text": "Квентин Тарантино",
+            "isRight": false,
+            "questionId": 125
+        },
+        {
+            "id": 340,
+            "text": "Фил Ламарр",
+            "isRight": true,
+            "questionId": 125
+        },
+        {
+            "id": 341,
+            "text": "Харви Кейтель",
+            "isRight": false,
+            "questionId": 125
+        },
+        {
+            "id": 342,
+            "text": "Криминальное чтиво",
+            "isRight": false,
+            "questionId": 126
+        },
+        {
+            "id": 343,
+            "text": "Бешеные псы",
+            "isRight": false,
+            "questionId": 126
+        },
+        {
+            "id": 344,
+            "text": "От заката до рассвета",
+            "isRight": false,
+            "questionId": 126
+        },
+        {
+            "id": 345,
+            "text": "Бесславные ублюдки",
+            "isRight": true,
+            "questionId": 126
+        },
+        {
+            "id": 346,
+            "text": "'Atom Bomb Baby'",
+            "isRight": false,
+            "questionId": 127
+        },
+        {
+            "id": 347,
+            "text": "'The Wanderer'",
+            "isRight": true,
+            "questionId": 127
+        },
+        {
+            "id": 348,
+            "text": "'Butcher Pete'",
+            "isRight": false,
+            "questionId": 127
+        },
+        {
+            "id": 349,
+            "text": "'Civilization'",
+            "isRight": false,
+            "questionId": 127
+        },
+        {
+            "id": 350,
+            "text": "Джаввик",
+            "isRight": true,
+            "questionId": 128
+        },
+        {
+            "id": 351,
+            "text": "Гаррус",
+            "isRight": false,
+            "questionId": 128
+        },
+        {
+            "id": 352,
+            "text": "Мордин",
+            "isRight": false,
+            "questionId": 128
+        },
+        {
+            "id": 353,
+            "text": "Лиара",
+            "isRight": false,
+            "questionId": 128
+        },
+        {
+            "id": 354,
+            "text": "Четыре комнаты",
+            "isRight": false,
+            "questionId": 129
+        },
+        {
+            "id": 355,
+            "text": "От заката до рассвета",
+            "isRight": false,
+            "questionId": 129
+        },
+        {
+            "id": 356,
+            "text": "Бешеные псы",
+            "isRight": false,
+            "questionId": 129
+        },
+        {
+            "id": 357,
+            "text": "Парни что надо",
+            "isRight": true,
+            "questionId": 129
+        },
+        {
+            "id": 358,
+            "text": "Плазменная винтовка",
+            "isRight": false,
+            "questionId": 130
+        },
+        {
+            "id": 359,
+            "text": "Fat Man",
+            "isRight": false,
+            "questionId": 130
+        },
+        {
+            "id": 360,
+            "text": "Ружьё Линкольна",
+            "isRight": true,
+            "questionId": 130
+        },
+        {
+            "id": 361,
+            "text": "Пистолет 10mm",
+            "isRight": false,
+            "questionId": 130
+        }
+    ]
+}
